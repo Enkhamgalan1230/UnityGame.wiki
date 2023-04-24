@@ -5,6 +5,10 @@ This is a 2D interactive Puzzle Escape room game with a time limit. Players shou
 ## Back Story
 This story will take place in Eastern Europe in the 1990s. The main character will believe that the war is still going on and will enter the war bunker, where he will be trapped for years. After all these years, he will try to escape the bunker, despite the lack of food and mental stability. Will he survive? 
 
+## Planning 
+
+![](https://github.com/Enkhamgalan1230/UnityGame/blob/43efb5af86f32b136aff33613a889c6078f2ce04/App05%20CO453/Images/gameidea.jpg)
+
 
 ## Features
 1. The player can move through rooms with the help of two arrows.
