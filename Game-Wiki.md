@@ -1,6 +1,10 @@
 # Game Description
 
-This is a 2D interactive Puzzle Escape room game with a time limit. Players should be very alert in order to find clues or items to solve the 
+This is a 2D interactive Puzzle Escape room game with a time limit. Players should be very alert in order to find clues or items to solve the riddles and escape the room eventually. 
+
+## Back Story
+This story will take place in Eastern Europe in the 1990s. The main character will believe that the war is still going on and will enter the war bunker, where he will be trapped for years. After all these years, he will try to escape the bunker, despite the lack of food and mental stability. Will he survive? 
+
 
 ## Features
 1. The player can move through rooms with the help of two arrows.
