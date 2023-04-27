@@ -1,27 +1,28 @@
 # Game Description
 
-This is a 2D interactive Puzzle Escape room game with a time limit. Players should be very alert in order to find clues or items to solve the riddles and escape the room eventually. 
+A shooting platform unity 2d game using C# and visual studio and the story is about a bodybuilder going through 3 levels using the "a, d" keys and shooting enemies with the "enter" key and jumping with the "w" key and at the end of each level there will be a piece of exercise equipment which requires a mini-game that challenges our main character that it will need the player to press "space" key constantly enough to finish(The bar level will decrease each second dramatically and player should tap space key to increase the bar, sth like this) and after each level, the bodybuilder will be bigger and bigger and win Mr.Olympia(finish). 
 
 ## Back Story
-This story will take place in Eastern Europe in the 1990s. The main character will believe that the war is still going on and will enter the war bunker, where he will be trapped for years. After all these years, he will try to escape the bunker, despite the lack of food and mental stability. Will he survive? 
+
+Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Injections, etc. 
 
 ## Planning 
 
-![](https://github.com/Enkhamgalan1230/UnityGame/blob/43efb5af86f32b136aff33613a889c6078f2ce04/App05%20CO453/Images/gameidea.jpg)
+![](https://github.com/Enkhamgalan1230/UnityGame/blob/038e4cd0c3c9f697b3a13026579b5b0ac5d16a65/App05%20CO453/Images/IMG-2251.jpg)
 
 
 ## Features
-1. The player can move through rooms with the help of two arrows.
-2. There will be a time limit to finish the game which is an insanity bar which will lead to the end of the game. Bar will reduce every certain period of time. 
-3. There will be interactive objects and puzzles.
-4. Inventory space with 8-item capacities.
-5. Full graphical background and background/game music all made by the creator.
-6. The game contains fixed objects.
-7. Game Back story before the game.
-8. Certain parts of the games are animated.
+1. The player can move side to side with the "a and d" keys and jump with the "w" key.
+2. There will be small minions trying to stop the player at each level.
+3. Three different levels to finish the entire game.
+4. "enter" key to shoot and destroy minions.
+5. Full graphical background image(potentially moving image,GIF).
+6. Background, shooting and more music/sound effects. 
+7. Explaining video or menu about the story and instructions before the start of the game.
+8. Animated characters.
 9. The game contains projectiles
-10. The game can have different endings depending on player choices and if player finishes in short time, final score will be higher.
-12. The game demonstrates an outstanding gameplay
+10. In each game there will be a mini-game. 
+12. The game demonstrates an outstanding gameplay.
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
