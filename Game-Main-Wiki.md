@@ -15,14 +15,13 @@ Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Inje
 1. The player can move side to side with the "a and d" keys and jump with the "w" key.
 2. There will be small minions trying to stop the player at each level.
 3. Three different levels to finish the entire game.
-4. "enter" key to shoot and destroy minions.
+4. Shoot and destroy minions.
 5. Full graphical background image(potentially moving image,GIF).
 6. Background, shooting and more music/sound effects. 
 7. Explaining video or menu about the story and instructions before the start of the game.
 8. Animated characters.
 9. The game contains projectiles
-10. In each game there will be a mini-game. 
-12. The game demonstrates an outstanding gameplay.
+10. In each level there will be a mini-game at the end. 
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
