@@ -1,6 +1,6 @@
 # Game Description
 
-A shooting platform unity 2d game using C# and visual studio and the story is about a bodybuilder going through 3 levels using the "a, d" keys and shooting enemies with the "enter" key and jumping with the "w" key and at the end of each level there will be a piece of exercise equipment which requires a mini-game that challenges our main character that it will need the player to press "space" key constantly enough to finish(The bar level will decrease each second dramatically and player should tap space key to increase the bar, sth like this) and after each level, the bodybuilder will be bigger and bigger and win Mr.Olympia(finish). 
+A shooting platform unity 2d game using C# and visual studio and the story is about a bodybuilder going through 3 levels using the "a, d" keys to move side to side and shooting enemies with the "enter" key and jumping with the "w" key and at the end of each level there will be a piece of exercise equipment which requires a mini-game that challenges our main character that it will need the player to press "space" key constantly enough to finish(The bar level will decrease each second dramatically and player should tap space key to increase the bar, sth like this) and after each level, the bodybuilder will be bigger and bigger and win Mr.Olympia(finish). 
 
 ## Back Story
 
