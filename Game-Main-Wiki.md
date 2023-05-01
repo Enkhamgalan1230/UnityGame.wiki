@@ -21,7 +21,9 @@ Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Inje
 7. Explaining video or menu about the story and instructions before the start of the game.
 8. Animated characters.
 9. The game contains projectiles
-10. In each level there will be a mini-game at the end. 
+10. Spikes on the ground and if the player touches the spike It will lead to death. 
+12. Small Barbell game at each level.
+13. Different styled platforms at each level. 
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
