@@ -71,8 +71,10 @@ Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Inje
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. New own animation ideas
+2. More enemies 
+3. Better movement mechanics
+4. New weapons
+5. Executive file for the game
+6. Better designs
+7. Thanks
