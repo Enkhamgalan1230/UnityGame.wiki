@@ -13,17 +13,21 @@ Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Inje
 
 ## Features
 1. The player can move side to side with the "a and d" keys and jump with the "w" key.
+2. The player can use a melee attack with the "f" key.
+3. The player can lift barbells using the "space" key.
 2. There will be small minions trying to stop the player at each level.
-3. Three different levels to finish the entire game.
-4. Shoot and destroy minions.
-5. Full graphical background image(potentially moving image,GIF).
-6. Background, shooting and more music/sound effects. 
-7. Explaining video or menu about the story and instructions before the start of the game.
-8. Animated characters.
-9. The game contains projectiles
+3. From Level 2, the player will be able to destroy minions.
+3. Three different styled playable platform levels(scenes) and Starting menu level as well as closing finish menu level.
+5. Full graphical background image.
+5. Moving, jumping, hitting and dying animation.
+6. Background and movement sound effects and music. 
+8. Animated enemy minion.
+9. The game contains projectiles.
 10. Spikes on the ground and if the player touches the spike It will lead to death. 
-12. Small Barbell game at each level.
-13. Different styled platforms at each level. 
+11. Collectable items and a menu showing the item count after each level.
+12. Moving sticky platform which can transport player.
+13. Moving saws(replaced it with my image because I thought it will be more fun) which go side to side to avoid.
+
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
