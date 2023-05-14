@@ -27,6 +27,9 @@ Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Inje
 13. Collectable items and a menu showing the item count after each level.
 14. Moving sticky platform which can transport the player.
 15. Moving saws(replaced it with my image because I thought it will be more fun) which go side to side to avoid.
+16. End of each level there will be a window with a button and the text opens and shows how many items the player collected and the button leads to the next level.
+17. Pause menu with resume game and quit game options added.
+18. Music on-off button. 
 
 
 
