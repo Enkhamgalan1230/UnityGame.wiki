@@ -81,6 +81,5 @@ Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Inje
 2. More enemies 
 3. Better movement mechanics
 4. New weapons
-5. Executive file for the game
-6. Better designs
-7. Thanks
+5. Better designs
+6. Power-ups 
