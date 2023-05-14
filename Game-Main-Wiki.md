@@ -73,7 +73,7 @@ Skinny guy trying to fulfil his life goal while trying to avoid a bad diet, Inje
 
 ## Pause menu
 
-![](## Sticky platform  ![](https://github.com/Enkhamgalan1230/UnityGame/blob/830f0e58ee1c9a42c2f9765cc7761763696d08fd/App05%20CO453/Images/sticky%20platform.png))
+![](https://github.com/Enkhamgalan1230/UnityGame/blob/9d47256247ced64ac4f9bb073d48978bc54c851a/App05%20CO453/Images/pause%20menu.png)
 
 # Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
