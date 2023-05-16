@@ -42,6 +42,9 @@ A guy trying to fulfil his life goal by becoming a Mr.Olympia
 
 # Game Testing
 
+##
+[Game play video footage, Click me!](https://youtu.be/ycHE05BmptU)
+
 ## Screen Shots
 
 ## Start Menu
